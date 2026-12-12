@@ -6,13 +6,12 @@
         <meta name="veiwport" content="width=device-width, initial-scale=1.0">
     -->
     <title>DangerDrive Website</title>
-    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="styles.css?v=4">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
-        href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+        href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400&family=Roboto:wght@400&display=swap"
         rel="stylesheet">
-    <script defer src="script.js"></script>
 </head>
 <!--
     <header class="header">
@@ -21,60 +20,65 @@
     -->
 
 <body>
-    <div class="modal-background" id="modal-background">
-        <div class="modal" id="modal">
-            <h1>what does "human made" mean?</h1>
-            <content>simple! no "ai" was used in the creation of this site.each character was typed by hand. if i ever
-            had a problem or wasn't sure how to do something, i would look it up or ask for help.</content>
-            <br>
-        </div>
-    </div>
     <div class="hero">
-        <div class="badge" id="badge">
-            ★ HUMAN MADE ★
-        </div>
         <div class="title m1">
             DangerDrive.com
         </div>
-        <div class="subtitle m1">
-            Quick links to all hosted services on DangerDrive.
-        </div>
     </div>
     <div class="grid">
-        <a href="https://jelly.dangerdrive.com/">
-            <button class="colorful-button jellyfin">
-                <div class="wrapper">
-                    <img src="icons/jellyfin.svg" alt="Jellyfin Icon" class="logo">
-                    <div class="label">Jellyfin</div>
-                    <div class="link-text">jelly.dangerdrive.com</div>
-            </button>
+        <a class="colorful-button jellyfin" href="https://jelly.dangerdrive.com/">
+            <div class="wrapper">
+                <img src="icons/jellyfin.svg" alt="Jellyfin Icon" class="logo">
+                <div class="label">Jellyfin</div>
+            </div>
         </a>
-        <a href="https://cloud.dangerdrive.com">
-            <button class="colorful-button cloudstorage">
-                <div class="wrapper">
-                    <img src="icons/nextcloud.svg" alt="Nextcloud Icon" class="logo">
-                    <div class="label">Cloud Storage</div>
-                    <div class="link-text">cloud.dangerdrive.com</div>
-            </button>
+        <a class="colorful-button cloudstorage" href="https://cloud.dangerdrive.com">
+            <div class="wrapper">
+                <img src="icons/nextcloud.svg" alt="Nextcloud Icon" class="logo">
+                <div class="label">Cloud Storage</div>
+            </div>
         </a>
-    </div>
-    <div class="grid">
-        <a href="https://audiomuse.dangerdrive.com/">
-            <button class="colorful-button audiomuse">
-                <div class="wrapper">
-                    <img src="icons/audiomuse.svg" alt="Audio Muse Icon" class="logo">
-                    <div class="label">Audio Muse</div>
-                    <div class="link-text">audiomuse.dangerdrive.com</div>
-            </button>
+        <a class="colorful-button audiomuse" href="https://audiomuse.dangerdrive.com/">
+            <div class="wrapper">
+                <img src="icons/audiomuse.svg" alt="Audio Muse Icon" class="logo">
+                <div class="label">Audio Muse</div>
+            </div>
         </a>
-        <a href="https://nas.dangerdrive.com/">
-            <button class="colorful-button nas">
-                <div class="wrapper">
-                    <img src="icons/truenas.svg" alt="NAS Icon" class="logo">
-                    <div class="label">NAS Management</div>
-                    <div class="link-text">nas.dangerdrive.com</div>
-                </div>
-            </button>
+        <a class="colorful-button nas" href="https://nas.dangerdrive.com/">
+            <div class="wrapper">
+                <img src="icons/truenas.svg" alt="NAS Icon" class="logo">
+                <div class="label">NAS Management</div>
+            </div>
+        </a>
+        <a class="colorful-button lidarr" href="https://lidarr.dangerdrive.com/">
+            <div class="wrapper">
+                <img src="icons/lidarr.svg" alt="Lidarr Icon" class="logo">
+                <div class="label">Lidarr</div>
+            </div>
+        </a>
+        <a class="colorful-button sonarr" href="https://sonarr.dangerdrive.com/">
+            <div class="wrapper">
+                <img src="icons/sonarr.svg" alt="Sonarr Icon" class="logo">
+                <div class="label">Sonarr</div>
+            </div>
+        </a>
+        <a class="colorful-button radarr" href="https://radarr.dangerdrive.com/">
+            <div class="wrapper">
+                <img src="icons/radarr.svg" alt="Radarr Icon" class="logo">
+                <div class="label">Radarr</div>
+            </div>
+        </a>
+        <a class="colorful-button deluge" href="https://deluge.dangerdrive.com/">
+            <div class="wrapper">
+                <img src="icons/deluge.svg" alt="Deluge Icon" class="logo">
+                <div class="label">Deluge</div>
+            </div>
+        </a>
+        <a class="colorful-button prowlarr" href="https://prowlarr.dangerdrive.com/">
+            <div class="wrapper">
+                <img src="icons/prowlarr.svg" alt="Prowlarr Icon" class="logo">
+                <div class="label">Prowlarr</div>
+            </div>
         </a>
     </div>
 </body>
