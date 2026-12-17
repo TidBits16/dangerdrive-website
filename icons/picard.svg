@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <circle cx="16" cy="16" r="15" fill="#fff"/>
+  <g transform="translate(16 16) scale(0.72) translate(-13.5 -15)">
+    <polygon fill="#771b85" points="13 1 1 8 1 22 13 29 13 1"/>
+    <polygon fill="#eb743b" points="14 1 26 8 26 22 14 29 14 1"/>
+  </g>
+</svg>
