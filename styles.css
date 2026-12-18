@@ -208,6 +208,12 @@ body {
         linear-gradient(128deg, #d97706 0%, #b45309 48%, #92400e 100%);
 }
 
+.chaptarr {
+    background:
+        radial-gradient(80% 150% at 0% 0%, #e07a88 0%, transparent 55%),
+        linear-gradient(128deg, #9b2340 0%, #7a1028 48%, #4c0618 100%);
+}
+
 .deluge {
     background:
         radial-gradient(80% 150% at 0% 0%, #7dd3fc 0%, transparent 58%),
