@@ -6,10 +6,10 @@
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
     <meta name="theme-color" content="#141414">
     <title>DangerDrive</title>
-    <link rel="stylesheet" href="styles.css?v=14">
+    <link rel="stylesheet" href="styles.css?v=21">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@400;500&display=swap" rel="stylesheet">
     <script src="script.js?v=3" defer></script>
 </head>
 
@@ -22,37 +22,45 @@
                 <span class="caret" aria-hidden="true"></span>
             </summary>
             <nav class="admin-menu" id="admin-menu" aria-label="Admin">
-                <a href="https://nas.dangerdrive.com/">
+                <a class="truenas" href="https://nas.dangerdrive.com/">
                     <img src="icons/truenas.svg" alt="" width="24" height="24">
-                    <span>NAS Management</span>
+                    <span class="admin-label">TrueNAS</span>
+                    <span class="admin-url">nas.dangerdrive.com</span>
                 </a>
-                <a href="https://audiomuse.dangerdrive.com/">
+                <a class="audiomuse" href="https://audiomuse.dangerdrive.com/">
                     <img src="icons/audiomuse.svg" alt="" width="24" height="24">
-                    <span>Audio Muse</span>
+                    <span class="admin-label">Audio Muse</span>
+                    <span class="admin-url">audiomuse.dangerdrive.com</span>
                 </a>
-                <a href="https://lidarr.dangerdrive.com/">
+                <a class="lidarr" href="https://lidarr.dangerdrive.com/">
                     <img src="icons/lidarr.svg" alt="" width="24" height="24">
-                    <span>Lidarr</span>
+                    <span class="admin-label">Lidarr</span>
+                    <span class="admin-url">lidarr.dangerdrive.com</span>
                 </a>
-                <a href="https://sonarr.dangerdrive.com/">
+                <a class="sonarr" href="https://sonarr.dangerdrive.com/">
                     <img src="icons/sonarr.svg" alt="" width="24" height="24">
-                    <span>Sonarr</span>
+                    <span class="admin-label">Sonarr</span>
+                    <span class="admin-url">sonarr.dangerdrive.com</span>
                 </a>
-                <a href="https://radarr.dangerdrive.com/">
+                <a class="radarr" href="https://radarr.dangerdrive.com/">
                     <img src="icons/radarr.svg" alt="" width="24" height="24">
-                    <span>Radarr</span>
+                    <span class="admin-label">Radarr</span>
+                    <span class="admin-url">radarr.dangerdrive.com</span>
                 </a>
-                <a href="https://deluge.dangerdrive.com/">
+                <a class="deluge" href="https://deluge.dangerdrive.com/">
                     <img src="icons/deluge.svg" alt="" width="24" height="24">
-                    <span>Deluge</span>
+                    <span class="admin-label">Deluge</span>
+                    <span class="admin-url">deluge.dangerdrive.com</span>
                 </a>
-                <a href="https://prowlarr.dangerdrive.com/">
+                <a class="prowlarr" href="https://prowlarr.dangerdrive.com/">
                     <img src="icons/prowlarr.svg" alt="" width="24" height="24">
-                    <span>Prowlarr</span>
+                    <span class="admin-label">Prowlarr</span>
+                    <span class="admin-url">prowlarr.dangerdrive.com</span>
                 </a>
-                <a href="https://picard.dangerdrive.com/">
+                <a class="picard" href="https://picard.dangerdrive.com/">
                     <img src="icons/picard.svg" alt="" width="24" height="24">
-                    <span>Picard</span>
+                    <span class="admin-label">Picard</span>
+                    <span class="admin-url">picard.dangerdrive.com</span>
                 </a>
             </nav>
         </details>
@@ -69,6 +77,7 @@
                     <span class="card-text">
                         <span class="card-name">Jellyfin</span>
                         <span class="card-hint">Watch and read</span>
+                        <span class="card-url">jelly.dangerdrive.com</span>
                     </span>
                 </a>
                 <a class="card navidrome" href="https://music.dangerdrive.com/">
@@ -78,15 +87,33 @@
                     <span class="card-text">
                         <span class="card-name">Navidrome</span>
                         <span class="card-hint">Music</span>
+                        <span class="card-url">music.dangerdrive.com</span>
                     </span>
                 </a>
                 <a class="card cloudstorage" href="https://cloud.dangerdrive.com">
                     <span class="logo-wrap">
-                        <img class="logo" src="icons/nextcloud.svg" alt="" width="36" height="36">
+                        <img class="logo" src="icons/nextcloud.svg?v=2" alt="" width="36" height="36">
                     </span>
                     <span class="card-text">
                         <span class="card-name">Cloud Storage</span>
                         <span class="card-hint">Files and sharing</span>
+                        <span class="card-url">cloud.dangerdrive.com</span>
+                    </span>
+                </a>
+            </div>
+        </section>
+
+        <section class="links" aria-labelledby="links-heading">
+            <h2 id="links-heading">Useful links</h2>
+            <div class="links-grid">
+                <a class="card wrapped" href="https://wrapped.devmatei.com/">
+                    <span class="logo-wrap">
+                        <img class="logo" src="icons/wrapped.svg?v=2" alt="" width="36" height="36">
+                    </span>
+                    <span class="card-text">
+                        <span class="card-name">Wrapped</span>
+                        <span class="card-hint">Listening recap</span>
+                        <span class="card-url">wrapped.devmatei.com</span>
                     </span>
                 </a>
             </div>

@@ -1,5 +1,6 @@
 :root {
     --font-family: "Poppins", "Helvetica Neue", Helvetica, Arial, sans-serif;
+    --brand-font: "Great Vibes", cursive;
     --text: #f6f6f6;
     --muted: #a3a3a3;
     --background: #141414;
@@ -50,8 +51,10 @@ body {
     margin: 0;
     min-width: 0;
     overflow: hidden;
-    font-size: 1.35rem;
-    font-weight: 500;
+    font-family: var(--brand-font);
+    font-size: 2.55rem;
+    font-weight: 400;
+    line-height: 1.35;
     letter-spacing: 0.01em;
     text-overflow: ellipsis;
     white-space: nowrap;
@@ -122,10 +125,13 @@ body {
     top: calc(100% + 0.55rem);
     right: 0;
     z-index: 30;
-    width: min(17.5rem, calc(100vw - 1.5rem));
-    max-height: min(70dvh, 32rem);
+    display: flex;
+    flex-direction: column;
+    gap: 0.4rem;
+    width: min(26rem, calc(100vw - 1.5rem));
+    max-height: min(70dvh, 36rem);
     margin: 0;
-    padding: 0.4rem;
+    padding: 0.45rem;
     overflow-y: auto;
     overscroll-behavior: contain;
     background: #1d1d1d;
@@ -139,18 +145,19 @@ body {
     display: flex;
     align-items: center;
     gap: 0.75rem;
-    min-height: 2.75rem;
-    padding: 0.45rem 0.7rem;
-    border-radius: 10px;
-    color: var(--text);
+    min-height: 3rem;
+    padding: 0.5rem 0.75rem;
+    border-radius: 12px;
+    color: #ffffff;
     font-size: 1rem;
     text-decoration: none;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.22);
     touch-action: manipulation;
     -webkit-tap-highlight-color: transparent;
 }
 
 .admin-menu a:active {
-    background: rgba(255, 255, 255, 0.12);
+    filter: brightness(1.12);
 }
 
 .admin-menu img {
@@ -160,13 +167,73 @@ body {
     flex: 0 0 auto;
 }
 
+.admin-label {
+    min-width: 0;
+}
+
+.admin-url {
+    margin-left: auto;
+    color: rgba(255, 255, 255, 0.78);
+    font-size: 0.75rem;
+    white-space: nowrap;
+}
+
+.truenas {
+    background:
+        radial-gradient(80% 150% at 0% 0%, #3ec4ea 0%, transparent 58%),
+        linear-gradient(128deg, #0c7eae 0%, #075f8a 48%, #043e5c 100%);
+}
+
+.audiomuse {
+    background:
+        radial-gradient(80% 150% at 0% 0%, #ffb089 0%, transparent 55%),
+        linear-gradient(128deg, #e11d74 0%, #e85d4c 46%, #c2410c 100%);
+}
+
+.lidarr {
+    background:
+        radial-gradient(80% 150% at 0% 0%, #34d399 0%, transparent 58%),
+        linear-gradient(128deg, #059669 0%, #047857 48%, #065f46 100%);
+}
+
+.sonarr {
+    background:
+        radial-gradient(80% 150% at 0% 0%, #67e8f9 0%, transparent 58%),
+        linear-gradient(128deg, #0891b2 0%, #0e7490 48%, #155e75 100%);
+}
+
+.radarr {
+    background:
+        radial-gradient(80% 150% at 0% 0%, #fcd34d 0%, transparent 55%),
+        linear-gradient(128deg, #d97706 0%, #b45309 48%, #92400e 100%);
+}
+
+.deluge {
+    background:
+        radial-gradient(80% 150% at 0% 0%, #7dd3fc 0%, transparent 58%),
+        linear-gradient(128deg, #2563eb 0%, #1d4ed8 46%, #1e3a8a 100%);
+}
+
+.prowlarr {
+    background:
+        radial-gradient(80% 150% at 0% 0%, #fdba74 0%, transparent 55%),
+        linear-gradient(128deg, #ea580c 0%, #c2410c 48%, #7c2d12 100%);
+}
+
+.picard {
+    background:
+        radial-gradient(80% 150% at 0% 0%, #f0abfc 0%, transparent 55%),
+        linear-gradient(128deg, #7e1d8d 0%, #9a3470 48%, #c45a32 100%);
+}
+
 .page {
     width: min(68rem, calc(100% - 2.5rem));
     margin: 0 auto;
     padding: 2.25rem 0 max(3rem, env(safe-area-inset-bottom));
 }
 
-.media h2 {
+.media h2,
+.links h2 {
     margin: 0 0 1rem;
     color: var(--muted);
     font-size: 0.8rem;
@@ -175,10 +242,22 @@ body {
     text-transform: uppercase;
 }
 
-.media-grid {
+.links {
+    margin-top: 2.75rem;
+}
+
+.media-grid,
+.links-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(15.5rem, 1fr));
     gap: 1rem;
+}
+
+.media-grid {
+    grid-template-columns: repeat(auto-fit, minmax(15.5rem, 1fr));
+}
+
+.links-grid {
+    grid-template-columns: repeat(auto-fill, minmax(15.5rem, 18rem));
 }
 
 .card {
@@ -205,7 +284,6 @@ body {
     width: 4.75rem;
     height: 4.75rem;
     border-radius: 16px;
-    background: rgba(255, 255, 255, 0.18);
     flex: 0 0 auto;
 }
 
@@ -220,7 +298,8 @@ body {
 }
 
 .card-name,
-.card-hint {
+.card-hint,
+.card-url {
     display: block;
 }
 
@@ -236,6 +315,15 @@ body {
     font-size: 0.95rem;
 }
 
+.card-url {
+    margin-top: 0.12rem;
+    overflow: hidden;
+    color: rgba(255, 255, 255, 0.72);
+    font-size: 0.8rem;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
 .jellyfin {
     background: linear-gradient(128deg, #aa5cc3 0%, #5d78cc 52%, #007eae 100%);
 }
@@ -244,6 +332,12 @@ body {
     background:
         radial-gradient(80% 140% at 0% 0%, #4aa6ff 0%, transparent 58%),
         linear-gradient(128deg, #1a8cff 0%, #0078e8 45%, #0050b0 100%);
+}
+
+.wrapped {
+    background:
+        radial-gradient(70% 130% at 0% 0%, #d8b4fe 0%, transparent 56%),
+        linear-gradient(128deg, #9333ea 0%, #7e22ce 46%, #4c1d95 100%);
 }
 
 .cloudstorage {
@@ -257,12 +351,9 @@ body {
         background: #2c2c2c;
     }
 
-    .card:hover {
-        filter: brightness(1.08);
-    }
-
+    .card:hover,
     .admin-menu a:hover {
-        background: rgba(255, 255, 255, 0.07);
+        filter: brightness(1.08);
     }
 }
 
@@ -273,6 +364,10 @@ body {
 }
 
 @media (max-width: 640px) {
+    .brand {
+        font-size: 2.15rem;
+    }
+
     .page {
         width: auto;
         margin-inline:
@@ -281,7 +376,8 @@ body {
         padding-top: 1.25rem;
     }
 
-    .media-grid {
+    .media-grid,
+    .links-grid {
         grid-template-columns: 1fr;
         gap: 0.75rem;
     }
